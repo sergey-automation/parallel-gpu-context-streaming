@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Configuration A — limited PCIe bandwidth">
+<title>Configuration A — limited PCIe bandwidth</title>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#43c58b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69a9f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="n" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#778493" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="998" height="438" rx="18" fill="#202327" stroke="#3d4249" stroke-width="1.5"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#edf1f5">Configuration A — limited PCIe bandwidth</text>
+<text x="32" y="70" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#b4beca">Six GPUs with independent PCIe Gen1 ×1 links</text>
+<rect x="32" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="107.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">GPU 0</text>
+<text x="107.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen1 ×1</text>
+<text x="107.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">183 MB/s</text>
+<path d="M107.5 186 V222" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="189" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="264.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">GPU 1</text>
+<text x="264.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen1 ×1</text>
+<text x="264.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">183 MB/s</text>
+<path d="M264.5 186 V222" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="346" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="421.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">GPU 2</text>
+<text x="421.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen1 ×1</text>
+<text x="421.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">183 MB/s</text>
+<path d="M421.5 186 V222" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="503" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="578.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">GPU 3</text>
+<text x="578.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen1 ×1</text>
+<text x="578.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">183 MB/s</text>
+<path d="M578.5 186 V222" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="660" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="735.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">GPU 4</text>
+<text x="735.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen1 ×1</text>
+<text x="735.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">183 MB/s</text>
+<path d="M735.5 186 V222" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="817" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="892.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">GPU 5</text>
+<text x="892.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen1 ×1</text>
+<text x="892.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">183 MB/s</text>
+<path d="M892.5 186 V222" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="32" y="226" width="936" height="74" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="500" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" fill="#edf1f5">System RAM / transfer buffers</text>
+<text x="500" y="281" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#43c58b">1,098 MB/s aggregate GPU bandwidth*</text>
+<path d="M500 300 V337" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="234" y="341" width="532" height="63" rx="9" fill="#20344d" stroke="#69a9f6" stroke-width="2"/>
+<text x="500" y="366" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#edf1f5">NVMe M.2 · PCIe Gen3 ×4</text>
+<text x="500" y="389" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#69a9f6">2,700 MB/s sustained write</text>
+<text x="32" y="418" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b4beca">* Expected results.</text>
+</svg>

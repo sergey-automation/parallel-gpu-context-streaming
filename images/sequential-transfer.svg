@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-label="Sequential transfer">
+<title>Sequential transfer</title>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#43c58b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69a9f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="n" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#778493" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="998" height="458" rx="18" fill="#202327" stroke="#3d4249" stroke-width="1.5"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#edf1f5">Sequential transfer</text>
+<text x="32" y="70" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#b4beca">One GPU transfer channel is active at a time</text>
+<rect x="32" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="107.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 0</text>
+<rect x="189" y="100" width="151" height="66" rx="10" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="264.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 1</text>
+<rect x="346" y="100" width="151" height="66" rx="10" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="421.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 2</text>
+<rect x="503" y="100" width="151" height="66" rx="10" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="578.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 3</text>
+<rect x="660" y="100" width="151" height="66" rx="10" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="735.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 4</text>
+<rect x="817" y="100" width="151" height="66" rx="10" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="892.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 5</text>
+<path d="M107.5 166 V205 H500 V241" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<text x="515" y="226" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#43c58b">Single GPU bandwidth</text>
+<rect x="280" y="245" width="440" height="64" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="500" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#edf1f5">RAM buffer</text>
+<path d="M500 309 V351" stroke="#778493" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#n)"/>
+<rect x="280" y="355" width="440" height="64" rx="9" fill="#20344d" stroke="#69a9f6" stroke-width="2"/>
+<text x="500" y="394" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#edf1f5">NVMe storage</text>
+<text x="32" y="438" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b4beca">Saving direction shown; restoration reverses the data flow.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="417" viewBox="0 0 1000 417" role="img" aria-label="Full context transfer cycle">
+<title>Full context transfer cycle</title>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#43c58b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69a9f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="n" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#778493" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="998" height="415" rx="18" fill="#202327" stroke="#3d4249" stroke-width="1.5"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#edf1f5">Full context transfer cycle</text>
+<text x="32" y="70" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#b4beca">Qwen3.6-35B-A3B · 262,144 tokens · 5 GiB F16 KV cache</text>
+<text x="32" y="108" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">Configuration A — PCIe Gen1 ×1</text>
+<text x="32" y="149" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">Sequential</text>
+<rect x="270" y="127" width="565" height="32" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="270" y="127" width="565.0" height="32" rx="6" fill="#778493" stroke="none" stroke-width="0"/>
+<text x="958" y="150" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#edf1f5">58.67 s</text>
+<text x="32" y="207" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">Parallel*</text>
+<rect x="270" y="185" width="565" height="32" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="270" y="185" width="94.18271689108573" height="32" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="958" y="208" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#edf1f5">9.78 s</text>
+<path d="M32 246 H968" stroke="#3d4249" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="276" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">Configuration B — PCIe Gen4 ×8</text>
+<text x="32" y="317" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">Sequential</text>
+<rect x="270" y="295" width="565" height="32" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="270" y="295" width="565.0" height="32" rx="6" fill="#778493" stroke="none" stroke-width="0"/>
+<text x="958" y="318" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#edf1f5">767 ms</text>
+<text x="32" y="375" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">Parallel*</text>
+<rect x="270" y="353" width="565" height="32" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="270" y="353" width="94.28943937418514" height="32" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="958" y="376" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#edf1f5">128 ms</text>
+<text x="32" y="395" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b4beca">* Expected results. Both configurations: up to 6× faster.</text>
+</svg>

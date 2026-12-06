@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="Parallel pipelined transfer">
+<title>Parallel pipelined transfer</title>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#43c58b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69a9f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="n" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#778493" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="998" height="478" rx="18" fill="#202327" stroke="#3d4249" stroke-width="1.5"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#edf1f5">Parallel pipelined transfer</text>
+<text x="32" y="70" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#b4beca">Independent GPU workers with double buffering</text>
+<rect x="32" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="107.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 0</text>
+<path d="M107.5 166 V210" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="32" y="215" width="151" height="104" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="107.5" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">RAM</text>
+<rect x="44" y="254" width="60" height="44" rx="5" fill="#193a30" stroke="#43c58b" stroke-width="1.5"/>
+<text x="74" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#43c58b">A</text>
+<text x="74" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<rect x="111" y="254" width="60" height="44" rx="5" fill="#20344d" stroke="#69a9f6" stroke-width="1.5"/>
+<text x="141" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#69a9f6">B</text>
+<text x="141" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<path d="M107.5 319 V342 L265 383" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="189" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="264.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 1</text>
+<path d="M264.5 166 V210" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="189" y="215" width="151" height="104" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="264.5" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">RAM</text>
+<rect x="201" y="254" width="60" height="44" rx="5" fill="#193a30" stroke="#43c58b" stroke-width="1.5"/>
+<text x="231" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#43c58b">A</text>
+<text x="231" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<rect x="268" y="254" width="60" height="44" rx="5" fill="#20344d" stroke="#69a9f6" stroke-width="1.5"/>
+<text x="298" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#69a9f6">B</text>
+<text x="298" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<path d="M264.5 319 V342 L359 383" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="346" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="421.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 2</text>
+<path d="M421.5 166 V210" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="346" y="215" width="151" height="104" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="421.5" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">RAM</text>
+<rect x="358" y="254" width="60" height="44" rx="5" fill="#193a30" stroke="#43c58b" stroke-width="1.5"/>
+<text x="388" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#43c58b">A</text>
+<text x="388" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<rect x="425" y="254" width="60" height="44" rx="5" fill="#20344d" stroke="#69a9f6" stroke-width="1.5"/>
+<text x="455" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#69a9f6">B</text>
+<text x="455" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<path d="M421.5 319 V342 L453 383" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="503" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="578.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 3</text>
+<path d="M578.5 166 V210" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="503" y="215" width="151" height="104" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="578.5" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">RAM</text>
+<rect x="515" y="254" width="60" height="44" rx="5" fill="#193a30" stroke="#43c58b" stroke-width="1.5"/>
+<text x="545" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#43c58b">A</text>
+<text x="545" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<rect x="582" y="254" width="60" height="44" rx="5" fill="#20344d" stroke="#69a9f6" stroke-width="1.5"/>
+<text x="612" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#69a9f6">B</text>
+<text x="612" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<path d="M578.5 319 V342 L547 383" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="660" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="735.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 4</text>
+<path d="M735.5 166 V210" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="660" y="215" width="151" height="104" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="735.5" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">RAM</text>
+<rect x="672" y="254" width="60" height="44" rx="5" fill="#193a30" stroke="#43c58b" stroke-width="1.5"/>
+<text x="702" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#43c58b">A</text>
+<text x="702" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<rect x="739" y="254" width="60" height="44" rx="5" fill="#20344d" stroke="#69a9f6" stroke-width="1.5"/>
+<text x="769" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#69a9f6">B</text>
+<text x="769" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<path d="M735.5 319 V342 L641 383" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="817" y="100" width="151" height="66" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="892.5" y="140.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#edf1f5">GPU 5</text>
+<path d="M892.5 166 V210" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#g)"/>
+<rect x="817" y="215" width="151" height="104" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="892.5" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#edf1f5">RAM</text>
+<rect x="829" y="254" width="60" height="44" rx="5" fill="#193a30" stroke="#43c58b" stroke-width="1.5"/>
+<text x="859" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#43c58b">A</text>
+<text x="859" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<rect x="896" y="254" width="60" height="44" rx="5" fill="#20344d" stroke="#69a9f6" stroke-width="1.5"/>
+<text x="926" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#69a9f6">B</text>
+<text x="926" y="289" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#edf1f5">32 MiB</text>
+<path d="M892.5 319 V342 L735 383" stroke="#69a9f6" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<rect x="228" y="388" width="544" height="58" rx="9" fill="#20344d" stroke="#69a9f6" stroke-width="2"/>
+<text x="500" y="424" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#edf1f5">NVMe storage</text>
+<text x="32" y="458" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b4beca">6 × 2 × 32 MiB = 384 MiB of intermediate RAM; buffer roles alternate.</text>
+</svg>

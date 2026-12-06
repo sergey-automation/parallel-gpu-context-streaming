@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="553" viewBox="0 0 1000 553" role="img" aria-label="Configuration B — high-performance system">
+<title>Configuration B — high-performance system</title>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#43c58b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69a9f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="n" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#778493" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="998" height="551" rx="18" fill="#202327" stroke="#3d4249" stroke-width="1.5"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#edf1f5">Configuration B — high-performance system</text>
+<text x="32" y="70" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#b4beca">Single AMD EPYC platform · six GPUs · sixteen NVMe SSDs</text>
+<rect x="32" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="107.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">RTX 5080</text>
+<text x="107.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen4 ×8</text>
+<text x="107.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">14 GB/s</text>
+<path d="M107.5 186 V220" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="189" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="264.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">RTX 5080</text>
+<text x="264.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen4 ×8</text>
+<text x="264.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">14 GB/s</text>
+<path d="M264.5 186 V220" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="346" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="421.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">RTX 5080</text>
+<text x="421.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen4 ×8</text>
+<text x="421.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">14 GB/s</text>
+<path d="M421.5 186 V220" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="503" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="578.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">RTX 5080</text>
+<text x="578.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen4 ×8</text>
+<text x="578.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">14 GB/s</text>
+<path d="M578.5 186 V220" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="660" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="735.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">RTX 5080</text>
+<text x="735.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen4 ×8</text>
+<text x="735.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">14 GB/s</text>
+<path d="M735.5 186 V220" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="817" y="100" width="151" height="86" rx="10" fill="#193a30" stroke="#43c58b" stroke-width="2"/>
+<text x="892.5" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#edf1f5">RTX 5080</text>
+<text x="892.5" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#edf1f5">Gen4 ×8</text>
+<text x="892.5" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#43c58b">14 GB/s</text>
+<path d="M892.5 186 V220" stroke="#43c58b" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="220" width="936" height="95" rx="9" fill="#292e34" stroke="#778493" stroke-width="2"/>
+<text x="500" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" fill="#edf1f5">AMD EPYC 7002 · 128 PCIe Gen4 lanes</text>
+<text x="500" y="273" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#edf1f5">8-channel DDR4-3200 · 204.8 GB/s theoretical</text>
+<text x="500" y="299" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#43c58b">84 GB/s aggregate GPU bandwidth*</text>
+<rect x="32" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="87" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 1</text>
+<rect x="150" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="205" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 2</text>
+<rect x="268" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="323" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 3</text>
+<rect x="386" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="441" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 4</text>
+<rect x="504" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="559" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 5</text>
+<rect x="622" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="677" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 6</text>
+<rect x="740" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="795" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 7</text>
+<rect x="858" y="339" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="913" y="364" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 8</text>
+<rect x="32" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="87" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 9</text>
+<rect x="150" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="205" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 10</text>
+<rect x="268" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="323" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 11</text>
+<rect x="386" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="441" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 12</text>
+<rect x="504" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="559" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 13</text>
+<rect x="622" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="677" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 14</text>
+<rect x="740" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="795" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 15</text>
+<rect x="858" y="385" width="110" height="38" rx="7" fill="#20344d" stroke="#69a9f6" stroke-width="1.7"/>
+<text x="913" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#edf1f5">SSD 16</text>
+<path d="M87 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M441 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M559 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M677 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M795 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M913 315 V339" stroke="#69a9f6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="435" width="936" height="48" rx="9" fill="#20344d" stroke="#69a9f6" stroke-width="2"/>
+<text x="500" y="465" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#edf1f5">RAID 0 · 16 × Gen4 ×4 · 7 GB/s each · 112 GB/s aggregate*</text>
+<rect x="32" y="493" width="936" height="24" rx="5" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="32" y="493" width="351" height="24" rx="0" fill="#21855e" stroke="none" stroke-width="0"/>
+<rect x="383" y="493" width="468" height="24" rx="0" fill="#386fae" stroke="none" stroke-width="0"/>
+<text x="207.5" y="510" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#edf1f5">48 GPU lanes</text>
+<text x="617" y="510" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#edf1f5">64 SSD lanes</text>
+<text x="909.5" y="510" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#edf1f5">16 spare</text>
+<text x="32" y="531" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b4beca">* Expected results.</text>
+</svg>

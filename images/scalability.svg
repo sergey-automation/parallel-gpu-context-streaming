@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="482" viewBox="0 0 1000 482" role="img" aria-label="Scalability">
+<title>Scalability</title>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#43c58b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#69a9f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="n" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#778493" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="998" height="480" rx="18" fill="#202327" stroke="#3d4249" stroke-width="1.5"/>
+<text x="32" y="43" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#edf1f5">Scalability</text>
+<text x="32" y="70" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#b4beca">Potential speedup with sufficient storage and system RAM bandwidth</text>
+<text x="32" y="126" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#edf1f5">2 GPUs</text>
+<rect x="205" y="102" width="620" height="34" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="205" y="102" width="77.5" height="34" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="960" y="126" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#edf1f5">2×</text>
+<text x="32" y="180" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#edf1f5">4 GPUs</text>
+<rect x="205" y="156" width="620" height="34" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="205" y="156" width="155.0" height="34" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="960" y="180" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#edf1f5">4×</text>
+<text x="32" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#edf1f5">6 GPUs</text>
+<rect x="205" y="210" width="620" height="34" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="205" y="210" width="232.5" height="34" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="960" y="234" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#edf1f5">6×</text>
+<text x="32" y="288" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#edf1f5">8 GPUs</text>
+<rect x="205" y="264" width="620" height="34" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="205" y="264" width="310.0" height="34" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="960" y="288" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#edf1f5">8×</text>
+<text x="32" y="342" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#edf1f5">12 GPUs</text>
+<rect x="205" y="318" width="620" height="34" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="205" y="318" width="465.0" height="34" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="960" y="342" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#edf1f5">12×</text>
+<text x="32" y="396" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#edf1f5">16 GPUs</text>
+<rect x="205" y="372" width="620" height="34" rx="6" fill="#292e34" stroke="none" stroke-width="0"/>
+<rect x="205" y="372" width="620.0" height="34" rx="6" fill="#43c58b" stroke="none" stroke-width="0"/>
+<text x="960" y="396" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#edf1f5">16×</text>
+<text x="32" y="460" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b4beca">* Expected results.</text>
+</svg>
