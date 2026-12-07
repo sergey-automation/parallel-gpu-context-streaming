@@ -1,0 +1,14 @@
+{
+  "ctx_32768.txt": {
+    "bytes": 288197,
+    "sha256": "56e6b4bf303e8f6f38a937d39fd47f937c69308952113a7c1a996d0157fa58d8"
+  },
+  "ctx_65536.txt": {
+    "bytes": 580304,
+    "sha256": "2d130dd2822d730723477fe9ab6b5f73b075428ea2d32bcb06f0ec006d852eda"
+  },
+  "ctx_8192.txt": {
+    "bytes": 72100,
+    "sha256": "6405b4d3bdd46b1c051c862a768dd48082796d9ebb4a7e3cb454f557ea8d0121"
+  }
+}

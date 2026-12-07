@@ -1,0 +1,18 @@
+2026-12-07T18:00:50.042297+00:00 Output: /home/serg/workspace/versions/llama.cpp_b12939_parallel_KV_save/KV_roundtrip_benchmark/reports/roundtrip_20261207_195712_04608a
+2026-12-07T18:00:50.376478+00:00 Prefill 8192 tokens (once, n_predict=0)
+2026-12-07T18:01:16.389934+00:00   8192 r1: 403331864 B; save=0.527s API=0.532s fsync=0.223s total=0.757s restore=1.507s API=1.509s cold=True SHA256=True
+2026-12-07T18:01:19.528629+00:00   8192 r2: 403331864 B; save=0.453s API=0.454s fsync=0.221s total=0.675s restore=1.505s API=1.506s cold=True SHA256=True
+2026-12-07T18:01:22.656138+00:00   8192 r3: 403331864 B; save=0.450s API=0.451s fsync=0.218s total=0.669s restore=1.503s API=1.504s cold=True SHA256=True
+2026-12-07T18:01:24.246889+00:00 8192: SHA256 after all 3 restores: True
+2026-12-07T18:01:24.362567+00:00 Prefill 32768 tokens (once, n_predict=0)
+2026-12-07T18:03:21.677328+00:00  32768 r1: 958257944 B; save=1.421s API=1.422s fsync=0.285s total=1.708s restore=4.761s API=4.761s cold=True SHA256=True
+2026-12-07T18:03:30.386076+00:00  32768 r2: 958257944 B; save=1.420s API=1.421s fsync=0.287s total=1.709s restore=4.761s API=4.762s cold=True SHA256=True
+2026-12-07T18:03:39.097797+00:00  32768 r3: 958257944 B; save=1.427s API=1.428s fsync=0.285s total=1.713s restore=4.760s API=4.760s cold=True SHA256=True
+2026-12-07T18:03:42.971868+00:00 32768: SHA256 after all 3 restores: True
+2026-12-07T18:03:43.168719+00:00 Prefill 65536 tokens (once, n_predict=0)
+2026-12-07T18:08:37.343810+00:00  65536 r1: 1698159384 B; save=2.907s API=2.908s fsync=0.254s total=3.162s restore=8.873s API=8.874s cold=True SHA256=True
+2026-12-07T18:08:53.337906+00:00  65536 r2: 1698159384 B; save=2.875s API=2.876s fsync=0.294s total=3.169s restore=8.874s API=8.874s cold=True SHA256=True
+2026-12-07T18:09:09.365814+00:00  65536 r3: 1698159384 B; save=2.914s API=2.915s fsync=0.286s total=3.201s restore=8.875s API=8.876s cold=True SHA256=True
+2026-12-07T18:09:16.377075+00:00 65536: SHA256 after all 3 restores: True
+2026-12-07T18:09:16.402857+00:00 Results: /home/serg/workspace/versions/llama.cpp_b12939_parallel_KV_save/KV_roundtrip_benchmark/reports/roundtrip_20261207_195712_04608a/results.csv
+2026-12-07T18:09:16.402953+00:00 FINISHED

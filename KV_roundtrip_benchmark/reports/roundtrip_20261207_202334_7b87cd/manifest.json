@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-07T18:27:12.391006+00:00",
+  "repository": "/home/serg/workspace/versions/llama.cpp_b12939",
+  "save_dir": "/mnt/pm981/KV_save_benchmark/roundtrip_20261207_202334_7b87cd",
+  "sizes": [
+    8192,
+    32768,
+    65536
+  ],
+  "server_ctx": 262144,
+  "repeats": 3,
+  "slots_initial": [
+    {
+      "id": 0,
+      "n_ctx": 262144,
+      "speculative": true,
+      "is_processing": false
+    }
+  ],
+  "gpu_ids": "0,1,2,3,4,5",
+  "interval_s": 0.2,
+  "benchmark_sha256": "9a4a84782ae8b4a084ade42be04a164efb402e73c0b04791a0d1892d501ac7ca",
+  "cache_policy": "fsync + SHA256 + erase + POSIX_FADV_DONTNEED + mincore",
+  "power_policy": "raw GPU telemetry only; no energy calculation",
+  "final_verification_save": "excluded from timed cycles"
+}
