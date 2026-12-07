@@ -7,6 +7,24 @@
 
 \* Expected results.
 
+## Context Saving Performance (including fsync)
+
+The implementation of parallel context saving (saving only, according to [Section 3.2 — Parallel transfer](#32-parallel-transfer)) achieved a **2.34–2.65× speedup**.
+
+Test configuration: llama.cpp b12939, 6 GPUs (PCIe Gen1 ×1 per GPU), Samsung PM981 NVMe (PCIe Gen3 ×4), Qwen3.6-35B-A3B Q8_0.
+
+Median of three measurements:
+
+| Context, tokens | File size, MB | Standard, s | Parallel, s | Speedup |
+|---:|---:|---:|---:|---:|
+| 8,192 | 403.33 | 1.580 | 0.675 | **2.34×** |
+| 32,768 | 958.26 | 4.521 | 1.709 | **2.65×** |
+| 65,536 | 1,698.16 | 8.370 | 3.169 | **2.64×** |
+
+Byte-for-byte identity of saved contexts was verified using SHA256.
+
+Benchmark scripts and measurement logs: [KV_roundtrip_benchmark](./KV_roundtrip_benchmark/).
+
 ## 1. Core principles
 
 - Independent, parallel data transfer for each GPU.
@@ -167,16 +185,17 @@ Input parameters:
 | Number of GPUs | 6 |
 
 Estimated data transfer times:
+| Operation | Configuration A — Theoretical | Configuration A — Extrapolated | Configuration B — Theoretical | Configuration B — Extrapolated |
+|---|---:|---:|---:|---:|
+| Sequential saving | 29.34 s | 29.34 s | 383 ms | 383 ms |
+| Parallel saving | 4.89 s | 11.11 s | 64 ms | 145 ms |
+| Sequential restoration | 29.34 s | 29.34 s | 383 ms | 383 ms |
+| Parallel restoration | 4.89 s | 11.11 s | 64 ms | 145 ms |
+| Full sequential cycle | 58.67 s | 58.67 s | 767 ms | 767 ms |
+| Full parallel cycle | 9.78 s | 22.22 s | 128 ms | 291 ms |
+| **Speedup** | **6×** | **2.64×** | **6×** | **2.64×** |
 
-| Operation | Configuration A | Configuration B |
-|---|---:|---:|
-| Sequential saving | 29.34 s | 383 ms |
-| Parallel saving\* | 4.89 s | 64 ms |
-| Sequential restoration | 29.34 s | 383 ms |
-| Parallel restoration\* | 4.89 s | 64 ms |
-| Full sequential cycle | 58.67 s | 767 ms |
-| Full parallel cycle\* | 9.78 s | 128 ms |
-| **Speedup\*** | **6×** | **6×** |
+Extrapolated values are based on the measured context saving speedup achieved using [Section 3.2 — Parallel transfer](#32-parallel-transfer).
 
 \* Expected results.
 
@@ -204,31 +223,33 @@ $$E=P\times T$$
 
 Energy balance for Configuration A:
 
-| Parameter | Sequential | Parallel\* |
-|---|---:|---:|
-| System power | 203 W | 410 W |
-| Saving time | 29.34 s | 4.89 s |
-| Saving energy | 1.654 Wh | 0.557 Wh |
-| Restoration time | 29.34 s | 4.89 s |
-| Restoration energy | 1.654 Wh | 0.557 Wh |
-| Full cycle time | 58.67 s | 9.78 s |
-| Full cycle energy | 3.309 Wh | 1.114 Wh |
+| Parameter | Sequential | Parallel — Theoretical | Parallel — Extrapolated |
+|---|---:|---:|---:|
+| System power | 203 W | 410 W | 410 W |
+| Saving time | 29.34 s | 4.89 s | 11.11 s |
+| Saving energy | 1.654 Wh | 0.557 Wh | 1.266 Wh |
+| Restoration time | 29.34 s | 4.89 s | 11.11 s |
+| Restoration energy | 1.654 Wh | 0.557 Wh | 1.266 Wh |
+| Full cycle time | 58.67 s | 9.78 s | 22.22 s |
+| Full cycle energy | 3.309 Wh | 1.114 Wh | 2.531 Wh |
+
+Extrapolated values are based on the measured 2.64× speedup achieved using [Section 3.2 — Parallel transfer](#32-parallel-transfer), assuming the same system power.
 
 \* Expected results.
 
 ![Energy consumption comparison](images/energy-consumption-comparison.svg)
 
-| Metric | Result\* |
-|---|---:|
-| Increase in power | 2.02× |
-| Reduction in transfer time | 6× |
-| Reduction in energy consumption | 2.97× |
-| Time savings | 83.3% |
-| Energy savings | 66.3% |
+| Metric | Theoretical | Extrapolated (Section 3.2) |
+|---|---:|---:|
+| Increase in power | 2.02× | 2.02× |
+| Reduction in transfer time | 6× | 2.64× |
+| Reduction in energy consumption | 2.97× | 1.31× |
+| Time savings | 83.3% | 62.1% |
+| Energy savings | 66.3% | 23.5% |
 
 \* Expected results.
 
-Despite higher system power during parallel transfer, the shorter transfer duration reduces total energy consumption by nearly a factor of three.
+Despite higher system power during parallel transfer, the shorter transfer duration reduces total energy consumption in both the theoretical and extrapolated scenarios.
 
 ## 8. Comparison with context recomputation
 
@@ -240,12 +261,12 @@ Three approaches to resuming a previously computed LLM context are considered:
 
 For Configuration A:
 
-| Parameter | Repeated prefill | Sequential restoration | Parallel restoration\* |
-|---|---:|---:|---:|
-| Number of tokens | 262,144 | 262,144 | 262,144 |
-| Power | P_prefill | 203 W | 410 W |
-| Time | T_prefill | 29.34 s | 4.89 s |
-| Energy | E_prefill | 1.654 Wh | 0.557 Wh |
+| Parameter | Repeated prefill | Sequential restoration | Parallel — Theoretical | Parallel — Extrapolated (Section 3.2) |
+|---|---:|---:|---:|---:|
+| Number of tokens | 262,144 | 262,144 | 262,144 | 262,144 |
+| Power | P_prefill | 203 W | 410 W | 410 W |
+| Time | T_prefill | 29.34 s | 4.89 s | 11.11 s |
+| Energy | E_prefill | 1.654 Wh | 0.557 Wh | 1.266 Wh |
 
 \* Expected results.
 
