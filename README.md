@@ -255,7 +255,7 @@ Despite higher system power during parallel transfer, the shorter transfer durat
 
 Three approaches to resuming a previously computed LLM context are considered:
 
-- Context recomputation (prefill).
+- Context recomputation (prefill), which can be accelerated using [TurboPrefill](https://github.com/sergey-automation/TurboPrefill).
 - Sequential restoration of the saved context.
 - Parallel pipelined restoration of the saved context.
 
@@ -284,14 +284,16 @@ Parallel data transfer reduces the time and energy required to reuse previously 
 
 With sufficient storage and system RAM bandwidth:
 
-| Number of GPUs | Potential speedup\* |
-|---:|---:|
-| 2 | 2× |
-| 4 | 4× |
-| 6 | 6× |
-| 8 | 8× |
-| 12 | 12× |
-| 16 | 16× |
+| Number of GPUs | Theoretical speedup | Extrapolated (Section 3.2) |
+|---:|---:|---:|
+| 2 | 2× | 1.59× |
+| 4 | 4× | 2.27× |
+| 6 | 6× | 2.64× |
+| 8 | 8× | 2.88× |
+| 12 | 12× | 3.16× |
+| 16 | 16× | 3.32× |
+
+Extrapolation uses Amdahl's law, assuming a constant non-parallelizable fraction derived from the measured 2.64× speedup with six GPUs.
 
 \* Expected results.
 
@@ -301,9 +303,12 @@ The proposed architecture is independent of specific GPU, PCIe, or storage gener
 
 ## 10. Project status
 
-Engineering concept for parallel saving and restoration of LLM contexts.
+Engineering concept with a validated implementation of parallel context saving according to [Section 3.2](#32-parallel-transfer).
+
+- [Implementation for llama.cpp b12939](./apply_parallel_context_save_b12939.py).
+- [Benchmark scripts and measurement results](./KV_roundtrip_benchmark/).
 
 ## Related projects
 
-- [TurboPrefill](https://github.com/sergey-automation/TurboPrefill)
-- [Parallel GPU Weight Loading](https://github.com/sergey-automation/parallel-gpu-weight-loading)
+- [Parallel GPU Weight Loading](https://github.com/sergey-automation/parallel-gpu-weight-loading) — parallel model weight loading.
+- [TurboPrefill](https://github.com/sergey-automation/TurboPrefill) — multi-GPU prefill acceleration.
